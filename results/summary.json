@@ -1,0 +1,244 @@
+{
+  "n_sims": 20,
+  "temp_err_sd": 2.5,
+  "accuracy_mape": {
+    "Naive: yesterday's peak": {
+      "all_days": 5.76,
+      "hottest_20pct": 4.95
+    },
+    "PeakShave weather model": {
+      "all_days": 3.82,
+      "hottest_20pct": 3.49
+    },
+    "PJM day-ahead forecast": {
+      "all_days": 2.04,
+      "hottest_20pct": 2.08
+    },
+    "PeakShave blend": {
+      "all_days": 2.42,
+      "hottest_20pct": 2.31
+    }
+  },
+  "budget_table": {
+    "Heat rule (forecast temp)": {
+      "5": 2.53,
+      "8": 3.4,
+      "10": 3.82,
+      "12": 4.17,
+      "15": 4.48,
+      "20": 4.83
+    },
+    "Grid forecast rule": {
+      "5": 3.5,
+      "8": 4.0,
+      "10": 4.6,
+      "12": 4.8,
+      "15": 4.9,
+      "20": 4.9
+    },
+    "PeakShave model": {
+      "5": 3.0,
+      "8": 3.6,
+      "10": 4.4,
+      "12": 4.6,
+      "15": 4.7,
+      "20": 5.0
+    }
+  },
+  "live_operation": {
+    "Heat rule (forecast temp)": {
+      "alerts_per_summer": 10.8,
+      "caught_of_5": 3.94,
+      "savings_2MW": 186953
+    },
+    "Grid forecast rule": {
+      "alerts_per_summer": 8.3,
+      "caught_of_5": 4.0,
+      "savings_2MW": 189800
+    },
+    "PeakShave model": {
+      "alerts_per_summer": 8.6,
+      "caught_of_5": 4.1,
+      "savings_2MW": 194545
+    }
+  },
+  "perfect_savings_2MW": 237250.0,
+  "per_year": {
+    "Heat rule (forecast temp)": [
+      {
+        "year": 2017,
+        "alerts": 3.9,
+        "caught": 2.3
+      },
+      {
+        "year": 2018,
+        "alerts": 11.65,
+        "caught": 4.2
+      },
+      {
+        "year": 2019,
+        "alerts": 9.75,
+        "caught": 3.6
+      },
+      {
+        "year": 2020,
+        "alerts": 11.3,
+        "caught": 3.75
+      },
+      {
+        "year": 2021,
+        "alerts": 12.95,
+        "caught": 4.15
+      },
+      {
+        "year": 2022,
+        "alerts": 8.05,
+        "caught": 2.6
+      },
+      {
+        "year": 2023,
+        "alerts": 6.6,
+        "caught": 4.25
+      },
+      {
+        "year": 2024,
+        "alerts": 14.6,
+        "caught": 4.7
+      },
+      {
+        "year": 2025,
+        "alerts": 15.55,
+        "caught": 5.0
+      },
+      {
+        "year": 2026,
+        "alerts": 13.3,
+        "caught": 4.85
+      }
+    ],
+    "Grid forecast rule": [
+      {
+        "year": 2017,
+        "alerts": 2.0,
+        "caught": 2.0
+      },
+      {
+        "year": 2018,
+        "alerts": 13.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2019,
+        "alerts": 3.0,
+        "caught": 2.0
+      },
+      {
+        "year": 2020,
+        "alerts": 10.0,
+        "caught": 4.0
+      },
+      {
+        "year": 2021,
+        "alerts": 15.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2022,
+        "alerts": 3.0,
+        "caught": 3.0
+      },
+      {
+        "year": 2023,
+        "alerts": 5.0,
+        "caught": 4.0
+      },
+      {
+        "year": 2024,
+        "alerts": 17.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2025,
+        "alerts": 9.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2026,
+        "alerts": 6.0,
+        "caught": 5.0
+      }
+    ],
+    "PeakShave model": [
+      {
+        "year": 2017,
+        "alerts": 4.0,
+        "caught": 3.0
+      },
+      {
+        "year": 2018,
+        "alerts": 10.0,
+        "caught": 4.0
+      },
+      {
+        "year": 2019,
+        "alerts": 7.0,
+        "caught": 3.0
+      },
+      {
+        "year": 2020,
+        "alerts": 7.0,
+        "caught": 3.0
+      },
+      {
+        "year": 2021,
+        "alerts": 16.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2022,
+        "alerts": 5.0,
+        "caught": 3.0
+      },
+      {
+        "year": 2023,
+        "alerts": 6.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2024,
+        "alerts": 14.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2025,
+        "alerts": 9.0,
+        "caught": 5.0
+      },
+      {
+        "year": 2026,
+        "alerts": 8.0,
+        "caught": 5.0
+      }
+    ]
+  },
+  "peak_hours": {
+    "13": 1,
+    "15": 2,
+    "16": 4,
+    "17": 24,
+    "18": 29
+  },
+  "fivecp_2026": [
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-09-01"
+  ],
+  "cleaned_days": [
+    "2020-07-13",
+    "2020-07-28",
+    "2020-07-29"
+  ],
+  "n_test_5cp": 50
+}
